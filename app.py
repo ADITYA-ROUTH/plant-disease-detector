@@ -166,6 +166,9 @@ def main():
             if st.button(texts.get('analyze', 'Analyze Image')):
                 with st.spinner('Analyzing...'):
                     class_name, confidence, all_probs, idx_to_class = predict_image(image, model, class_indices)
+
+                    if confidence < 0.60:
+                        st.warning(f"⚠️ **Low Confidence ({confidence*100:.1f}%)**: The model is interpreting this as '{class_name}', but it isn't sure. If this isn't a plant leaf, please ignore this result!")
                     description, treatment = get_treatment_info(class_name)
                     save_history_entry(class_name, confidence, description, treatment)
                     
