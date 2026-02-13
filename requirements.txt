@@ -1,0 +1,9 @@
+streamlit
+tensorflow
+pillow
+numpy
+matplotlib
+plotly
+fpdf
+google-generativeai
+requests
