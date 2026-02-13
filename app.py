@@ -150,12 +150,14 @@ def main():
         model = load_model()
         class_indices = load_class_indices()
         
-        tab1, tab2 = st.tabs(["☁️ Upload", "📸 Camera"])
+        tab1, tab2 = st.tabs(["📸 Phone Camera / Upload", "🔴 Live Webcam"])
         image_file = None
         
         with tab1:
+            st.info("📱 **Mobile Users:** Tap 'Browse files' -> Select 'Camera' to use your **Back Camera**.")
             image_file = st.file_uploader(texts['upload'], type=['jpg', 'png', 'jpeg'])
         with tab2:
+            st.caption("Instructions: If this opens the selfie camera, try the 'Phone Camera' tab instead.")
             camera_img = st.camera_input("Take a Photo")
             if camera_img: image_file = camera_img
             
