@@ -1,26 +1,85 @@
 
-# Python
+# =========================
+# Python cache
+# =========================
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environments
+# =========================
 venv/
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/
+env/
+ENV/
 
-# Datasets & Archives
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints
+
+# =========================
+# Environment variables
+# =========================
+.env
+
+# =========================
+# Dataset (usually large)
+# =========================
 dataset/
-archive.zip
-training_history.png
+data/
+
+# =========================
+# Model files (large)
+# =========================
+*.h5
+*.hdf5
+*.keras
+*.pt
+*.pth
+
+# =========================
+# Training outputs
+# =========================
+*.png
+*.jpg
+*.jpeg
+logs/
+runs/
+
+# =========================
+# Archives
+# =========================
+*.zip
+*.tar
+*.gz
+
+# =========================
+# System files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Python build files
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# History / temp files
+# =========================
+history.json
+
+# =========================
+# Misc
+# =========================
+*.log
+
