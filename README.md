@@ -1,6 +1,6 @@
 # Plant Disease Recognition Web App 🌿
 
-## 1️⃣ Project Overview
+## 1️⃣ Project Overviews
 
 ### Problem Statement
 Plant diseases are a major threat to food security, causing significant production losses. Early and accurate diagnosis is crucial for effective disease management. However, manual identification by experts is time-consuming, expensive, and not always accessible to farmers in remote areas.
